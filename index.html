@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr" translate="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - GREVE Ange Frédéric</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div id="loader">
+        <div class="loader-content">
+            <div class="reveal-text">Ange Frédéric Yanwouk</div>
+            <div class="loading-bar"></div>
+            <div class="reveal-sub">Initialisation de l'interface...</div>
+        </div>
+    </div>
+
+    <div id="portfolio-content" style="display:none; opacity:0;">
+        
+        <header>
+            <div class="header-content">
+                <div class="header-text">
+                    <h1>GREVE Ange Frédéric Yanwouk</h1>
+                    <p>📍 Fianarantsoa, Madagascar</p>
+                    <p>🚀 Support client • Designer Photoshop • Développeur Web</p>
+                </div>
+                <div class="profile-container">
+                    <img src="image/ange.png" alt="Ange" class="profile-img" onclick="openLightbox(this.src)">
+                </div>
+            </div>
+
+            <nav>
+                <button type="button" onclick="toggleSection('about')">👤 À propos</button>
+                <button type="button" onclick="toggleSection('formation')">🎓 Formation</button>
+                <button type="button" onclick="toggleSection('xp')">💼 Expériences</button>
+                <button type="button" onclick="toggleSection('design')">🎨 Photoshop</button>
+                <button type="button" onclick="toggleSection('contact')">📩 Contact</button>
+            </nav>
+        </header>
+
+        <main>
+            <div id="welcome-area">
+                <div class="welcome-languages">
+                    <span class="lang-text active">Bienvenue</span>
+                    <span class="lang-text">Welcome</span>
+                    <span class="lang-text">Tongasoa</span>
+                </div>
+                <div class="punchline">
+                    <div class="line-decorator"></div>
+                    <p class="main-phrase">"Vos défis techniques, nos solutions numériques"</p>
+                </div>
+            </div>
+
+            <section id="about" class="content">
+                <h2>👤 À PROPOS DE MOI</h2>
+                <div class="card">
+                    <p>Passionné par l'informatique et le design, je transforme vos idées en réalité numérique avec précision et créativité.</p>
+                </div>
+            </section>
+
+            <section id="formation" class="content">
+                <h2>🎓 FORMATION</h2>
+                <div class="card">
+                    <h3>💻 Informatique</h3>
+                    <p>Licence en Informatique – CENTEMAD (2022)</p>
+                </div>
+            </section>
+
+            <section id="xp" class="content">
+                <h2>💼 EXPÉRIENCES</h2>
+                <div class="card">
+                    <h3>Dirigeant Entreprise Numérique</h3>
+                    <p>2021 - Présent | Gestion de services informatiques et multimédias.</p>
+                </div>
+            </section>
+
+            <section id="design" class="content">
+                <h2>🎨 PROJETS PHOTOSHOP</h2>
+                <div class="card">
+                    <p>Galerie en cours de mise à jour...</p>
+                </div>
+            </section>
+
+            <section id="contact" class="content">
+                <h2>📩 ME CONTACTER</h2>
+                <div class="contact-grid">
+                    <a href="https://wa.me/261345942635" class="contact-btn">WhatsApp</a>
+                    <a href="mailto:weshleyyanward@gmail.com" class="contact-btn">Email</a>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <div id="imageLightbox" class="lightbox" onclick="closeLightbox()">
+        <img id="enlargedImg" src="">
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
